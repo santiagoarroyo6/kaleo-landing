@@ -710,3 +710,13 @@ html.checkout-open { overflow: hidden; }
   .star__photo img { transform: none; transition: none; }
   .playedat__track { animation: none; }
 }
+
+/* ================= TODOS LOS VIERNES (2 dic): página general sin fecha concreta ================= */
+.hero__sound { margin: 14px 0 0; font-size: clamp(12px, 1.3vw, 15px); font-weight: 800; letter-spacing: .3em; text-transform: uppercase; color: var(--red-hot); }
+.hero__sound i { font-style: normal; margin: 0 .5em; opacity: .7; }
+.facts { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1000px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) {
+  .hero__sound { font-size: 11px; letter-spacing: .22em; color: var(--red); }
+  .facts { grid-template-columns: 1fr 1fr; }
+}

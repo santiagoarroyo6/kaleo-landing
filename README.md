@@ -1,4 +1,13 @@
-# KALEO · web de la apertura (vista previa para Tavo)
+# KALEO · web general de todos los viernes
+
+**Desde el 2 dic 2026** la web es una página general que sirve para todos los viernes (pedido de Tavo): "KALEO — Worldwide Latin Party",
+cada viernes 10 PM – 4 AM en 561 George St, Sydney; Reggaeton, Dembow & Hits; 18+ con ID; sección **Our Team** con los DJs
+(DJ Seres, Pipinho, Syar). Nada lleva fecha concreta: sin cuenta atrás, sin `.ics`, sin "Grand Opening". Los botones Get Tickets
+abren el evento recurrente de Humanitix **sin `dateId`** (`.../tickets?accesscode=WEB`): Humanitix muestra el calendario y la persona elige su viernes.
+JSON-LD: `Event` con `eventSchedule` semanal (viernes 22:00–04:00, Australia/Sydney). Imagen para compartir: `assets/img/og-kaleo.jpg`
+(generada con `02_HERRAMIENTAS_IA/KALEO_WEB_OG_OSCURO_FINAL.py` cambiando los textos). Para añadir un DJ: copiar un `<article class="star">` en `index.html` y su `performer` en el JSON-LD.
+
+## Historia: web de la apertura
 
 Web estática de una página para la **Grand Opening del viernes 20 nov 2026**, 10 PM – 3:30 AM,
 561 George St (downstairs at Cheers Bar). **Versión 4 (9 nov): estilo discoteca oscuro**, a petición del dueño
@@ -6,7 +15,7 @@ Web estática de una página para la **Grand Opening del viernes 20 nov 2026**, 
 fotos reales de la fiesta teñidas de rojo en el inicio, haces de luz, láseres, humo, destello y ecualizador en CSS,
 cintas de texto en movimiento, botón "BIG OPENING" en la barra de arriba. La v3 (crema, estilo flyer) quedó en el
 historial de git (commit eef78b6).
-**Entradas (11 nov):** los botones Get Ticket abren el pago de Humanitix dentro de la web (ventana con iframe en modo widget `?w=true`, fecha del 20 nov fijada con `dateId=6af3ddf4823547a7dbb0559b`). Código en `site/checkout.js`; sin JS el enlace va directo a `/tickets`. **Códigos de acceso (12 nov):** los enlaces llevan `accesscode=WEB`; cada canal o promotor tiene su enlace `kaleoevent.com.au/?s=<canal>` y `site/tickets.js` pone su código (lista `CODES`: `sms`→SMS, `adsbrasil`→ADSBRASIL) y lo recuerda 7 días. Así Humanitix separa las ventas por canal. Para un promotor nuevo: crear el código en Humanitix y añadir una línea en `CODES`. **Colores:** naranja quemado de Humanitix `#C03304` (12 nov). Horario: 10 PM – 4 AM. Para otra fecha, cambiar el `dateId` en `index.html` y `faq.html`. Texto público en inglés.
+**Entradas (11 nov):** los botones Get Ticket abren el pago de Humanitix dentro de la web (ventana con iframe en modo widget `?w=true`, fecha del 20 nov fijada con `dateId=6af3ddf4823547a7dbb0559b`). Código en `site/checkout.js`; sin JS el enlace va directo a `/tickets`. **Códigos de acceso (12 nov):** los enlaces llevan `accesscode=WEB`; cada canal o promotor tiene su enlace `kaleoevent.com.au/?s=<canal>` y `site/tickets.js` pone su código (lista `CODES`: `sms`→SMS, `adsbrasil`→ADSBRASIL) y lo recuerda 7 días. Así Humanitix separa las ventas por canal. Para un promotor nuevo: crear el código en Humanitix y añadir una línea en `CODES`. **Colores:** naranja quemado de Humanitix `#C03304` (12 nov). Horario: 10 PM – 4 AM. (Ya no se usa `dateId`: ver arriba.) Texto público en inglés.
 
 ## Estructura
 - `site/` es la web: `index.html`, `styles.css`, `main.js`, `assets/` (logos, fotos, vídeos, fuente).
